@@ -9,7 +9,7 @@ The person's body pose exactly matches the OpenPose skeleton in image 1, full bo
 
 ## 2. 실험 프롬프트
 
-**A, C, D: 창고 작업자** (D는 포즈 조건과 1번 문장 없이 사용)
+**A, C, D와 포즈 03~07: 창고 작업자** (D는 포즈 조건과 1번 문장 없이 사용)
 ```
 a warehouse worker wearing an orange safety vest and a white hard hat, in a bright warehouse with tall shelves, photorealistic
 ```
@@ -24,7 +24,19 @@ an astronaut in a white space suit on the surface of the moon, photorealistic
 a warehouse worker wearing an orange safety vest and a white hard hat, sitting on a wooden stool, in a bright warehouse with tall shelves, photorealistic
 ```
 
+**포즈 04 + 의자와 팔짱**
+```
+a warehouse worker wearing an orange safety vest and a white hard hat, sitting and leaning with folded arms on a tall wooden stool in front of the body, in a bright warehouse with tall shelves, photorealistic
+```
+
+**포즈 07 + 점프**
+```
+a warehouse worker wearing an orange safety vest and a white hard hat, jumping in the air with both feet off the ground, in a bright warehouse with tall shelves, photorealistic
+```
+
 ## 3. 참조 사진을 만든 프롬프트 (포즈 조건 없이 글로만)
+
+pose_03부터 pose_07까지는 Gemini로 따로 만든 사진입니다.
 
 **pose_01: 한 팔 들기**
 ```
